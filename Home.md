@@ -14,3 +14,4 @@ Firstly we run pyfasta to create the windows that we will check for the CpG isla
 Then we are going to run the calculate_obs_exp_cpg.py script by selecting the %GC content and Obs/Exp ratio and window size (200 nt in this case):  
 `calculate_obs_exp_cpg.py -in test.split.200mer.199overlap.fasta -out cpg_table.txt -win 200 -gc 55 -ratio 1.0`  
 The output file will look like:  
+![](https://github.com/olgatsiouri1996/CpG_island_identification/blob/master/example_output.png)
