@@ -16,5 +16,4 @@ Then we are going to run the calculate_obs_exp_cpg.py script by selecting the %G
 The output file will look like:  
 ![](https://github.com/olgatsiouri1996/CpG_island_identification/blob/master/example_output.png)  
 # **Extra notes**  
-you can create an alias in ~/.bash_aliases and then run the scripts as a part of a bash pipeline by running the scripts interactively:  
-`bash -i pipeline.sh`
+you can create an alias in ~/.bash_aliases and then run the scripts as a part of a bash pipeline by running the scripts interactively: `bash -i pipeline.sh`
