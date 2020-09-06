@@ -1,5 +1,5 @@
-# **CpG_island_identification**  
-![](https://github.com/olgatsiouri1996/CpG_island_identification/blob/master/CpG.png)  
+# **CpG_island_identification**   
+![](https://github.com/olgatsiouri1996/CpG_island_identification/blob/master/CpG.png) 
 # **Depedences**
 1. python3   
 2. [bioconda](https://bioconda.github.io/user/install.html) 
