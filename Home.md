@@ -18,4 +18,4 @@ The output file will look like:
 # **Extra notes**  
 You can create an alias in ~/.bash_aliases and then run the scripts as a part of a bash pipeline by running the scripts interactively: `bash -i pipeline.sh`  
 # **Errors**   
-The error that can arise if the calculations does not meet the createria of the users thresholds is `IndexError: single positional indexer is out-of-bounds `. If this error appears rerun the program with other parameters and it will work
+The error that can arise if the calculations does not meet the createria of the users thresholds is   `IndexError: single positional indexer is out-of-bounds `. If this error appears rerun the program with other parameters and it will work
