@@ -16,4 +16,6 @@ Then we are going to run the calculate_obs_exp_cpg.py script by selecting the %G
 The output file will look like:  
 ![](https://github.com/olgatsiouri1996/CpG_island_identification_pipeline/blob/master/output.png)
 # **Extra notes**  
-you can create an alias in ~/.bash_aliases and then run the scripts as a part of a bash pipeline by running the scripts interactively: `bash -i pipeline.sh`
+You can create an alias in ~/.bash_aliases and then run the scripts as a part of a bash pipeline by running the scripts interactively: `bash -i pipeline.sh`  
+# **Errors**   
+The error that can arise if the calculations does not meet the createria of the users thresholds is `IndexError: single positional indexer is out-of-bounds `. If this error appears rerun the program with other parameters and it will work
