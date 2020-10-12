@@ -1,4 +1,4 @@
-# **CpG_island_identification_pipeline**   
+# **CpG_island_identificator**   
 ![](https://github.com/olgatsiouri1996/CpG_island_identification/blob/master/arguments.png) 
 # **Depedences**
 1. python3   
