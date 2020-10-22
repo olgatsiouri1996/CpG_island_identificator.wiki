@@ -1,7 +1,7 @@
 # **CpG_island_identificator**   
 ![](https://github.com/olgatsiouri1996/CpG_island_identification/blob/master/arguments.png) 
 # **Depedences**
-1. python3   
+1. pythonb3.8 or later
 2. [bioconda](https://bioconda.github.io/user/install.html) 
 3. argparse: `pip3 install argparse`  
 4. biopython: `conda install biopython` (do not install with pip as it may have trouble recognising the imported packages)
