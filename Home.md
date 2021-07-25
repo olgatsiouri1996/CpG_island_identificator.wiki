@@ -13,6 +13,6 @@ This script can be run also as GUI by running: `python3 cpg_island_identificator
 The output file will look like:  
 ![](https://github.com/olgatsiouri1996/CpG_island_identification_pipeline/blob/master/example.png)
 # **Extra notes**  
-You can create an alias in ~/.bash_aliases and then run the script as a part of a bash pipeline by running the script interactively: `bash -i pipeline.sh`. Also you can reverse complement the sequence to search the minus strand by using: [reverse_complement_fasta.py](https://github.com/olgatsiouri1996/biomisc/blob/main/fasta_manipulation/reverse_complement_fasta.py) or [reverse_complement_fasta_gui.py](https://github.com/olgatsiouri1996/bioinfo_gui_scripts/blob/master/fasta_manipulation/reverse_complement_fasta_gui.py)
+You can create an alias in ~/.bash_aliases and then run the script as a part of a bash pipeline by running the script interactively: `bash -i pipeline.sh`.
 # **Errors**   
 The error that can arise if the calculations does not meet the createria of the users thresholds is   `IndexError: single positional indexer is out-of-bounds `. If this error appears rerun the program with other parameters and it will work.
